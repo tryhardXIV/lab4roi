@@ -53,11 +53,7 @@
 - `orders` — замовлення;
 - `order_items` — склад замовлень.
 
-<img width="978" height="457" alt="image" src="https://github.com/user-attachments/assets/6a3642b5-16cd-4a31-ac6d-77580da79b62" />
-
-
 <img width="978" height="457" alt="image" src="https://github.com/user-attachments/assets/9a866c0f-e895-430c-a2c9-f1c01e31c594" />
-
 
 Використано первинні та зовнішні ключі, обмеження цілісності та відповідні типи даних.
 
